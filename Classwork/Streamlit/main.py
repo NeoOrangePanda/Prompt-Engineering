@@ -50,3 +50,6 @@ def main():
         st.markdown(response)
     else:
         st.info("Please enter a question to ask")
+
+if __name__ == "__main__":
+    main()
