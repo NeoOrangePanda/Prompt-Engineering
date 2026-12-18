@@ -44,7 +44,7 @@ def main():
     user_input = st.text_input("Enter your question here.")
 
     if user_input:
-        st.write(f"**Your question:**: {user_input}")
+        st.write(f"**Your question:** {user_input}")
         response = complete_answer(user_input)
         st.write("**AI Answer:**")
         st.markdown(response)
